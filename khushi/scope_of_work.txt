@@ -1,0 +1,39 @@
+Rivalry Web Scope of Work
+
+Project type
+1. A web based prototype of an online gaming hub for students.
+2. Runs locally without paid services. All data comes from the documented sample data sets.
+
+In scope
+1. Web demo environment set up for Rivalry Web that any reviewer can run locally.
+2. One student player flow that covers sign in, game discovery, room creation, joining a room by code, and viewing a simple leaderboard.
+3. One organizer flow that covers creating an event, selecting eligible games, and viewing a basic participation summary.
+4. Core pages for home, games list, room list and room details, events list and event details, a simple leaderboard, and a simple profile.
+5. Mock authentication flow for three roles, which are student player, organizer, and reviewer.
+6. Sample data sets for users, games, rooms, events, and match results, documented in assets.pdf.
+7. A short list of app level settings such as app name, default role, and feature toggles, documented in assets.pdf.
+8. A short walkthrough that shows how a reviewer can move through all main flows using the sample data.
+9. Runnable local build plus source files, with all free public assets included inside the project folder.
+
+Student player features
+1. Sign up or log in through a simple mock flow with no real backend account system.
+2. View a list of featured games with title, genre, recommended player count, and a casual or ranked tag.
+3. Create a private room for a chosen game and receive a generated room code.
+4. Join an existing room by entering a known room code.
+5. View simple leaderboards that are computed from mock match data.
+
+Organizer features
+1. Create campus events with a title, description, time window, and a set of eligible games.
+2. View basic event summaries such as the number of matches played and the top players for that event.
+
+Reviewer support
+1. Run the project locally using the provided instructions.
+2. Navigate all main flows using only the sample data.
+3. Verify that every page behaves as described in the instructions file.
+
+Out of scope
+1. Real gameplay engines or real game logic.
+2. Real time networking or live multiplayer sessions.
+3. Real payment processing or paid third party services.
+4. Production grade security, scaling, or deployment.
+5. Final production art and final branded components.

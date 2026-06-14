@@ -1,0 +1,5 @@
+Rivalry Web Overview
+
+Rivalry Web is a browser based gaming hub for college and school students. Students sign in, browse a curated game catalog, create or join private rooms by code, take part in small campus events, and view leaderboards. Organizers create events and read simple participation summaries.
+
+This phase is a web based prototype, not a finished platform. The prototype must demonstrate the student flow from sign in through discovery, room creation, room joining, and leaderboard viewing, and the organizer flow from event creation through eligible games and a participation summary. Game sessions use mock data, so there is no real game engine and no real time networking. Everything runs locally with no paid service, using free placeholder assets kept inside the project folder.
